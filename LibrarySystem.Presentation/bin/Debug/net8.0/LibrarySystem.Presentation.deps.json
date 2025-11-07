@@ -1,0 +1,71 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LibrarySystem.Presentation/1.0.0": {
+        "dependencies": {
+          "LibrarySystem.Service": "1.0.0"
+        },
+        "runtime": {
+          "LibrarySystem.Presentation.dll": {}
+        }
+      },
+      "LibrarySystem.Domain/1.0.0": {
+        "runtime": {
+          "LibrarySystem.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LibrarySystem.Repository/1.0.0": {
+        "dependencies": {
+          "LibrarySystem.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LibrarySystem.Repository.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LibrarySystem.Service/1.0.0": {
+        "dependencies": {
+          "LibrarySystem.Repository": "1.0.0"
+        },
+        "runtime": {
+          "LibrarySystem.Service.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LibrarySystem.Presentation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LibrarySystem.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LibrarySystem.Repository/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LibrarySystem.Service/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

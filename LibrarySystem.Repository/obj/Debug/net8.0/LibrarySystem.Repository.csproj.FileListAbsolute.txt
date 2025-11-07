@@ -1,0 +1,15 @@
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\bin\Debug\net8.0\LibrarySystem.Repository.deps.json
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\bin\Debug\net8.0\LibrarySystem.Repository.dll
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\bin\Debug\net8.0\LibrarySystem.Repository.pdb
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\bin\Debug\net8.0\LibrarySystem.Domain.dll
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\bin\Debug\net8.0\LibrarySystem.Domain.pdb
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibrarySystem.Repository.csproj.AssemblyReference.cache
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibrarySystem.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibrarySystem.Repository.AssemblyInfoInputs.cache
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibrarySystem.Repository.AssemblyInfo.cs
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibrarySystem.Repository.csproj.CoreCompileInputs.cache
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibraryS.0641922A.Up2Date
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibrarySystem.Repository.dll
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\refint\LibrarySystem.Repository.dll
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\LibrarySystem.Repository.pdb
+C:\Users\Said_Nuraliyev\Desktop\LibrarySystem\LibrarySystem.Repository\obj\Debug\net8.0\ref\LibrarySystem.Repository.dll

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4547951F-2A78-43A8-BBDF-FADFF380B991}|LibrarySystem.Presentation\\LibrarySystem.Presentation.csproj|c:\\users\\said_nuraliyev\\desktop\\librarysystem\\librarysystem.presentation\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4547951F-2A78-43A8-BBDF-FADFF380B991}|LibrarySystem.Presentation\\LibrarySystem.Presentation.csproj|solutionrelative:librarysystem.presentation\\controllers\\librarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C0CF7D-88A5-4BA2-9171-34E12D15342E}|LibrarySystem.Service\\LibrarySystem.Service.csproj|c:\\users\\said_nuraliyev\\desktop\\librarysystem\\librarysystem.service\\services\\implementations\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C0CF7D-88A5-4BA2-9171-34E12D15342E}|LibrarySystem.Service\\LibrarySystem.Service.csproj|solutionrelative:librarysystem.service\\services\\implementations\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C04655E-13C0-4FCA-B6E6-DAFD155210B1}|LibrarySystem.Repository\\LibrarySystem.Repository.csproj|c:\\users\\said_nuraliyev\\desktop\\librarysystem\\librarysystem.repository\\repositories\\implementations\\libraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C04655E-13C0-4FCA-B6E6-DAFD155210B1}|LibrarySystem.Repository\\LibrarySystem.Repository.csproj|solutionrelative:librarysystem.repository\\repositories\\implementations\\libraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A36C0F82-2C5C-428D-9164-4F13F8D94F20}|LibrarySystem.Domain\\LibrarySystem.Domain.csproj|c:\\users\\said_nuraliyev\\desktop\\librarysystem\\librarysystem.domain\\entities\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A36C0F82-2C5C-428D-9164-4F13F8D94F20}|LibrarySystem.Domain\\LibrarySystem.Domain.csproj|solutionrelative:librarysystem.domain\\entities\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Domain\\Entities\\Library.cs",
+              "RelativeDocumentMoniker": "LibrarySystem.Domain\\Entities\\Library.cs",
+              "ToolTip": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Domain\\Entities\\Library.cs",
+              "RelativeToolTip": "LibrarySystem.Domain\\Entities\\Library.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:16:19.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Repository\\Repositories\\Implementations\\LibraryRepository.cs",
+              "RelativeDocumentMoniker": "LibrarySystem.Repository\\Repositories\\Implementations\\LibraryRepository.cs",
+              "ToolTip": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Repository\\Repositories\\Implementations\\LibraryRepository.cs",
+              "RelativeToolTip": "LibrarySystem.Repository\\Repositories\\Implementations\\LibraryRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:56:40.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibraryController.cs",
+              "DocumentMoniker": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Presentation\\Controllers\\LibraryController.cs",
+              "RelativeDocumentMoniker": "LibrarySystem.Presentation\\Controllers\\LibraryController.cs",
+              "ToolTip": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Presentation\\Controllers\\LibraryController.cs",
+              "RelativeToolTip": "LibrarySystem.Presentation\\Controllers\\LibraryController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwIkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:44:43.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Service\\Services\\Implementations\\LibraryService.cs",
+              "RelativeDocumentMoniker": "LibrarySystem.Service\\Services\\Implementations\\LibraryService.cs",
+              "ToolTip": "C:\\Users\\Said_Nuraliyev\\Desktop\\LibrarySystem\\LibrarySystem.Service\\Services\\Implementations\\LibraryService.cs",
+              "RelativeToolTip": "LibrarySystem.Service\\Services\\Implementations\\LibraryService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwEQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:44:21.731Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
